@@ -1,233 +1,423 @@
+/* Selector global. */
 * {
+  /* Elimina margen por defecto. */
   margin: 0;
+  /* Elimina padding por defecto. */
   padding: 0;
+  /* Incluye bordes en el tamano. */
   box-sizing: border-box;
+/* Fin del reset. */
 }
 
+/* Estilos del contenedor principal. */
 .app {
+  /* Alto minimo de pantalla completa. */
   min-height: 100vh;
+  /* Fondo degradado. */
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* Espaciado interno. */
   padding: 2rem;
+  /* Familia tipografica. */
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    /* Continuacion de la tipografia. */
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    /* Fuente de respaldo. */
     sans-serif;
+/* Fin del contenedor principal. */
 }
 
+/* Tarjeta central. */
 .container {
+  /* Ancho maximo. */
   max-width: 600px;
+  /* Centrado horizontal. */
   margin: 0 auto;
+  /* Fondo blanco. */
   background: white;
+  /* Esquinas redondeadas. */
   border-radius: 20px;
+  /* Espacio interno. */
   padding: 2rem;
+  /* Sombra. */
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+/* Fin de la tarjeta. */
 }
 
+/* Estilos del titulo. */
 h1 {
+  /* Color del texto. */
   color: #333;
+  /* Separacion inferior. */
   margin-bottom: 1.5rem;
+  /* Centrado. */
   text-align: center;
+  /* Tamano del texto. */
   font-size: 2rem;
+/* Fin del titulo. */
 }
 
-/* Add Note Form */
+/* Etiqueta de seccion: Add Note Form. */
 .add-note-form {
+  /* Layout en fila. */
   display: flex;
+  /* Separacion entre elementos. */
   gap: 0.5rem;
+  /* Margen inferior. */
   margin-bottom: 1.5rem;
+/* Fin del formulario. */
 }
 
+/* Input de nueva nota. */
 .note-input {
+  /* Ocupa el espacio disponible. */
   flex: 1;
+  /* Espaciado interno. */
   padding: 0.75rem 1rem;
+  /* Borde gris. */
   border: 2px solid #e0e0e0;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+  /* Tamano de fuente. */
   font-size: 1rem;
+  /* Transicion de borde. */
   transition: border-color 0.3s;
+/* Fin del input. */
 }
 
+/* Estado de foco. */
 .note-input:focus {
+  /* Quita el contorno. */
   outline: none;
+  /* Borde destacado. */
   border-color: #667eea;
+/* Fin del foco. */
 }
 
+/* Boton de agregar. */
 .add-button {
+  /* Espaciado interno. */
   padding: 0.75rem 1.5rem;
+  /* Fondo degradado. */
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* Texto blanco. */
   color: white;
+  /* Sin borde. */
   border: none;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+  /* Tamano del texto. */
   font-size: 1rem;
+  /* Grosor del texto. */
   font-weight: 600;
+  /* Cursor en mano. */
   cursor: pointer;
+  /* Transiciones. */
   transition: transform 0.2s, box-shadow 0.2s;
+/* Fin del boton. */
 }
 
+/* Hover del boton. */
 .add-button:hover {
+  /* Eleva el boton. */
   transform: translateY(-2px);
+  /* Sombra de hover. */
   box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+/* Fin del hover. */
 }
 
+/* Click del boton. */
 .add-button:active {
+  /* Vuelve a su posicion. */
   transform: translateY(0);
+/* Fin del active. */
 }
 
-/* Filters */
+/* Etiqueta de seccion: Filters. */
 .filters {
+  /* Margen inferior. */
   margin-bottom: 1.5rem;
+  /* Espacio interno. */
   padding: 1rem;
+  /* Fondo claro. */
   background: #f8f9fa;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+/* Fin de filtros. */
 }
 
+/* Input de busqueda. */
 .search-input {
+  /* Ancho completo. */
   width: 100%;
+  /* Espacio interno. */
   padding: 0.75rem 1rem;
+  /* Borde gris. */
   border: 2px solid #e0e0e0;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+  /* Tamano de fuente. */
   font-size: 1rem;
+  /* Margen inferior. */
   margin-bottom: 1rem;
+  /* Transicion de borde. */
   transition: border-color 0.3s;
+/* Fin del input. */
 }
 
+/* Estado de foco. */
 .search-input:focus {
+  /* Quita el contorno. */
   outline: none;
+  /* Resalta el borde. */
   border-color: #667eea;
+/* Fin del foco. */
 }
 
+/* Contenedor de checkboxes. */
 .checkbox-filters {
+  /* Layout en fila. */
   display: flex;
+  /* Separacion. */
   gap: 1.5rem;
+  /* Centrado horizontal. */
   justify-content: center;
+/* Fin del contenedor. */
 }
 
+/* Etiqueta de checkbox. */
 .checkbox-label {
+  /* Layout en fila. */
   display: flex;
+  /* Centrado vertical. */
   align-items: center;
+  /* Separacion. */
   gap: 0.5rem;
+  /* Cursor en mano. */
   cursor: pointer;
+  /* Grosor medio. */
   font-weight: 500;
+  /* Color de texto. */
   color: #555;
+/* Fin etiqueta checkbox. */
 }
 
+/* Checkbox dentro de la etiqueta. */
 .checkbox-label input[type='checkbox'] {
+  /* Ancho. */
   width: 18px;
+  /* Alto. */
   height: 18px;
+  /* Cursor en mano. */
   cursor: pointer;
+  /* Color del checkbox. */
   accent-color: #667eea;
+/* Fin del checkbox. */
 }
 
+/* Texto de la etiqueta. */
 .checkbox-label span {
+  /* Evita seleccionar texto. */
   user-select: none;
+/* Fin del texto. */
 }
 
-/* Notes List */
+/* Etiqueta de seccion: Notes List. */
 .notes-list {
+  /* Margen inferior. */
   margin-bottom: 1.5rem;
+  /* Alto maximo con scroll. */
   max-height: 400px;
+  /* Scroll vertical. */
   overflow-y: auto;
+/* Fin de la lista. */
 }
 
+/* Tarjeta de nota. */
 .note-item {
+  /* Layout en fila. */
   display: flex;
+  /* Centrado vertical. */
   align-items: center;
+  /* Espacio entre contenido y boton. */
   justify-content: space-between;
+  /* Espaciado interno. */
   padding: 1rem;
+  /* Separacion entre notas. */
   margin-bottom: 0.5rem;
+  /* Fondo blanco. */
   background: white;
+  /* Borde gris. */
   border: 2px solid #e0e0e0;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+  /* Transicion suave. */
   transition: all 0.3s;
+/* Fin de nota. */
 }
 
+/* Hover en nota. */
 .note-item:hover {
+  /* Borde destacado. */
   border-color: #667eea;
+  /* Sombra ligera. */
   box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+/* Fin hover nota. */
 }
 
+/* Nota completada. */
 .note-item.completed {
+  /* Fondo mas claro. */
   background: #f8f9fa;
+  /* Opacidad reducida. */
   opacity: 0.7;
+/* Fin nota completada. */
 }
 
+/* Contenido principal de la nota. */
 .note-content {
+  /* Layout en fila. */
   display: flex;
+  /* Centrado vertical. */
   align-items: center;
+  /* Separacion. */
   gap: 0.75rem;
+  /* Ocupa el espacio restante. */
   flex: 1;
+/* Fin contenido nota. */
 }
 
+/* Checkbox de nota. */
 .note-checkbox {
+  /* Ancho. */
   width: 20px;
+  /* Alto. */
   height: 20px;
+  /* Cursor en mano. */
   cursor: pointer;
+  /* Color del checkbox. */
   accent-color: #667eea;
+/* Fin checkbox nota. */
 }
 
+/* Texto de nota. */
 .note-text {
+  /* Tamano de texto. */
   font-size: 1rem;
+  /* Color de texto. */
   color: #333;
+  /* Permite cortar palabras largas. */
   word-break: break-word;
+/* Fin texto nota. */
 }
 
+/* Texto cuando esta completada. */
 .note-item.completed .note-text {
+  /* Tacha el texto. */
   text-decoration: line-through;
+  /* Color mas tenue. */
   color: #999;
+/* Fin texto completado. */
 }
 
+/* Boton eliminar. */
 .delete-button {
+  /* Espaciado interno. */
   padding: 0.5rem 1rem;
+  /* Fondo rojo. */
   background: #ff6b6b;
+  /* Texto blanco. */
   color: white;
+  /* Sin borde. */
   border: none;
+  /* Esquinas redondeadas. */
   border-radius: 8px;
+  /* Tamano de texto. */
   font-size: 0.9rem;
+  /* Grosor del texto. */
   font-weight: 600;
+  /* Cursor en mano. */
   cursor: pointer;
+  /* Transicion suave. */
   transition: all 0.2s;
+/* Fin boton eliminar. */
 }
 
+/* Hover en eliminar. */
 .delete-button:hover {
+  /* Fondo mas intenso. */
   background: #ff5252;
+  /* Eleva el boton. */
   transform: translateY(-2px);
+  /* Sombra. */
   box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+/* Fin hover eliminar. */
 }
 
+/* Active en eliminar. */
 .delete-button:active {
+  /* Vuelve a su posicion. */
   transform: translateY(0);
+/* Fin active eliminar. */
 }
 
+/* Mensaje sin notas. */
 .no-notes {
+  /* Centrado. */
   text-align: center;
+  /* Color tenue. */
   color: #999;
+  /* Espaciado interno. */
   padding: 2rem;
+  /* Tamano de texto. */
   font-size: 1.1rem;
+/* Fin mensaje sin notas. */
 }
 
-/* Stats */
+/* Etiqueta de seccion: Stats. */
 .stats {
+  /* Centrado. */
   text-align: center;
+  /* Espaciado interno. */
   padding: 1rem;
+  /* Fondo claro. */
   background: #f8f9fa;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+  /* Color de texto. */
   color: #666;
+  /* Grosor medio. */
   font-weight: 500;
+/* Fin de estadisticas. */
 }
 
-/* Scrollbar Styling */
+/* Etiqueta de seccion: Scrollbar Styling. */
 .notes-list::-webkit-scrollbar {
+  /* Ancho de scrollbar. */
   width: 8px;
+/* Fin scrollbar. */
 }
 
+/* Fondo del track. */
 .notes-list::-webkit-scrollbar-track {
+  /* Color de fondo. */
   background: #f1f1f1;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+/* Fin track. */
 }
 
+/* Barra de scroll. */
 .notes-list::-webkit-scrollbar-thumb {
+  /* Color de la barra. */
   background: #667eea;
+  /* Esquinas redondeadas. */
   border-radius: 10px;
+/* Fin thumb. */
 }
 
+/* Hover de la barra. */
 .notes-list::-webkit-scrollbar-thumb:hover {
+  /* Color en hover. */
   background: #764ba2;
+/* Fin hover barra. */
 }

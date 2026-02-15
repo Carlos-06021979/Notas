@@ -1,29 +1,45 @@
-// Componente hijo que demuestra el uso de props y eventos
+// Componente hijo que demuestra el uso de props y eventos.
+// Declara el componente y sus props.
 function NoteItem({ note, onToggle, onDelete }) {
   // Props recibidas:
   // - note: objeto con {id, text, completed}
-  // - onToggle: función callback para manejar el cambio de estado
-  // - onDelete: función callback para eliminar la nota
+  // - onToggle: funcion callback para manejar el cambio de estado
+  // - onDelete: funcion callback para eliminar la nota
 
+  // Inicia el render.
   return (
-    <div className={`note-item ${note.completed ? 'completed' : ''}`}>
-      <div className="note-content">
-        <input
-          type="checkbox"
-          checked={note.completed}
-          onChange={() => onToggle(note.id)} // Emite evento al padre
-          className="note-checkbox"
-        />
-        <span className="note-text">{note.text}</span>
+    <>
+      {/* Contenedor de nota */}
+      <div className={`note-item ${note.completed ? 'completed' : ''}`}>
+        {/* Contenido principal */}
+        <div className="note-content">
+          {/* Checkbox de completada */}
+          <input
+            type="checkbox"
+            checked={note.completed}
+            onChange={() => onToggle(note.id)}
+            className="note-checkbox"
+          />
+          {/* Texto de la nota */}
+          <span className="note-text">{note.text}</span>
+          {/* Fin contenido principal */}
+        </div>
+        {/* Boton eliminar */}
+        <button
+          onClick={() => onDelete(note.id)}
+          className="delete-button"
+        >
+          {/* Texto del boton */}
+          Eliminar
+          {/* Fin del boton */}
+        </button>
+        {/* Fin contenedor de nota */}
       </div>
-      <button
-        onClick={() => onDelete(note.id)} // Emite evento al padre
-        className="delete-button"
-      >
-        Eliminar
-      </button>
-    </div>
+    </>
   )
+  // Fin del return.
+  // Fin del componente.
 }
 
+// Exporta el componente.
 export default NoteItem

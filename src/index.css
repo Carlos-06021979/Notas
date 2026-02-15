@@ -1,13 +1,25 @@
+/* Estilos globales del body. */
 body {
+  /* Quita el margen por defecto. */
   margin: 0;
+  /* Tipografia base. */
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    /* Continuacion de tipografia. */
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    /* Fuente de respaldo. */
     sans-serif;
+  /* Suavizado en WebKit. */
   -webkit-font-smoothing: antialiased;
+  /* Suavizado en macOS. */
   -moz-osx-font-smoothing: grayscale;
+/* Fin estilos body. */
 }
 
+/* Estilos para etiquetas code. */
 code {
+  /* Tipografia monoespaciada. */
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    /* Fuente de respaldo. */
     monospace;
+/* Fin estilos code. */
 }
